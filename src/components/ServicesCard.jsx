@@ -1,0 +1,28 @@
+import { CheckIcon } from "@heroicons/react/16/solid";
+
+
+function ServicesCard({title, icon : Icon, features}) {
+  return ( 
+    <>
+      <div className="bg-white rounded-xl shadow-xl p-6 transition-transform hover:-translate-y-1 ">
+        <div className="flex items-center gap-3 mb-4">
+          {Icon && <Icon className="h-8 w-8 text-orange-700"/>}
+          <h3 className="text-3xl">{title}</h3>
+        </div>
+        
+
+        <ul>
+          {features.map((feature, index) => (
+            <li key={index} className="flex items-start gap-2 space-y-6">
+              <CheckIcon className="h-6 w-6 text-orange-700" />
+              <span className="text-lg">{feature}</span>
+            </li>
+          ))}
+        </ul>
+
+      </div>
+    </>
+   );
+}
+
+export default ServicesCard;
