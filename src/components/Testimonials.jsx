@@ -1,6 +1,6 @@
 function Testimonials() {
   return (  
-    <section className=" grid grid-cols-2 sm:grid-cols-1 pt-24 pb-30 bg-gray-50">
+    <section className="pt-24 pb-30 bg-gray-50">
       <h1 className="text-5xl mb-7 text-center">What Clients Say</h1>
       
       <div className="grid md:grid-cols-2 sm:grid-cols-1 gap-8 px-8">

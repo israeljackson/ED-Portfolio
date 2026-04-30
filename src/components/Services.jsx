@@ -18,6 +18,7 @@ function Services() {
     id:2, 
     title:"Growth",
     icon: RocketLaunchIcon,
+    isPopular: true,
     features:[
       "Complete brand identity",
       "Logo suite and variations",
@@ -52,6 +53,7 @@ function Services() {
            title={service.title}
            icon={service.icon}
            features={service.features}
+           isPopular={services.isPopular}
           />
         ))}
       </div>
