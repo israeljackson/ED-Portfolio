@@ -53,7 +53,7 @@ function Services() {
            title={service.title}
            icon={service.icon}
            features={service.features}
-           isPopular={services.isPopular}
+           isPopular={service.isPopular}
           />
         ))}
       </div>
